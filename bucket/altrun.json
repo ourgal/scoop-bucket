@@ -1,12 +1,12 @@
 {
-    "version": "2026.11.30",
+    "version": "2026.12.02",
     "description": "一款轻量、高效、功能强大的启动工具",
     "homepage": "https://github.com/zhugecaomao/ALTRun",
     "license": "GPL-3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhugecaomao/ALTRun/releases/download/2026.11.30/ALTRun_v2026.11.30.zip",
-            "hash": "b41b1c6694f7a23d7930d73949ae5c64b006d2bfbb3af62a7dd2d7b6f9122d7d"
+            "url": "https://github.com/zhugecaomao/ALTRun/releases/download/2026.12.02/ALTRun_v2026.12.02.zip",
+            "hash": "bc15a5aa1553748ff7452e463e13458cd01da38ba6a38273ded2811707c31bcc"
         }
     },
     "bin": "ALTRun.exe",
