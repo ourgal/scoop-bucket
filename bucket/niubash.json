@@ -1,33 +1,28 @@
 {
-    "version": "1.5.3",
-    "description": "A simple and fast command-line tool for managing files and directories",
-    "homepage": "https://github.com/unixwin/niubash",
-    "license": "MIT",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/unixwin/niubash/releases/download/v1.5.3/niubash-win-x64.zip",
-            "hash": "5c9435a3f5a020d81b845803bc6e22c99cd1fe4a57fda00784815581b7684244"
-        }
-    },
-    "extract_dir": "niubash-v1.5.2-win-x64",
-    "bin": "niu.exe",
-    "shortcuts": [
-        [
-            "niu.exe",
-            "Niubash"
-        ]
-    ],
-    "checkver": {
-        "github": "https://github.com/unixwin/niubash"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/unixwin/niubash/releases/download/v$version/niubash-win-x64.zip",
-                "hash": {
-                    "url": "$url.sha256"
-                }
-            }
-        }
+  "version": "1.5.3",
+  "description": "A simple and fast command-line tool for managing files and directories",
+  "homepage": "https://github.com/unixwin/niubash",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/unixwin/niubash/releases/download/v1.5.3/niubash-win-x64.zip",
+      "hash": "5c9435a3f5a020d81b845803bc6e22c99cd1fe4a57fda00784815581b7684244"
     }
+  },
+  "extract_dir": "niubash-v1.5.3-win-x64",
+  "bin": "niu.exe",
+  "shortcuts": [["niu.exe", "Niubash"]],
+  "checkver": {
+    "github": "https://github.com/unixwin/niubash"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/unixwin/niubash/releases/download/v$version/niubash-win-x64.zip",
+        "hash": {
+          "url": "$url.sha256"
+        }
+      }
+    }
+  }
 }
