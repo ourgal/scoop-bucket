@@ -1,11 +1,11 @@
 {
-    "version": "22.1.1",
+    "version": "22.1.6",
     "description": "A cargo subcommand for checking and applying updates to installed executables",
     "homepage": "https://github.com/nabijaczleweli/cargo-update",
     "license": "MIT",
-    "url": "https://github.com/nabijaczleweli/cargo-update/releases/download/v22.1.1/cargo-update-v22.1.1.zip",
-    "hash": "2ff2dc5df3babf9d4d7be585a730ea3c685ac0535558d52cc0c54342b4e635fb",
-    "extract_dir": "cargo-update-v22.1.1",
+    "url": "https://github.com/nabijaczleweli/cargo-update/releases/download/v22.1.6/cargo-update-v22.1.6.zip",
+    "hash": "3332111a5a782eeafb98c21c3334357b18deaa5c1ee8b6824e1482c133b4314e",
+    "extract_dir": "cargo-update-v22.1.6",
     "bin": [
         "cargo-install-update.exe",
         "cargo-install-update-config.exe"
