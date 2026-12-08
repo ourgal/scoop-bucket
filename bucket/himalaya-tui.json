@@ -1,0 +1,29 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/refs/heads/master/schema.json",
+    "version": "2026-12-08",
+    "description": "TUI to manage emails (prebuilt binaries)",
+    "homepage": "https://github.com/ourgal/himalaya-tui-bin",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ourgal/himalaya-tui-bin/releases/latest/download/himalaya-tui-x86_64-windows.exe#/himalaya-tui.exe",
+            "hash": "2238ee597c2887496c0437b071efec8c806cc2339da20dd7c70706970b7b5a39"
+        }
+    },
+    "bin": "himalaya-tui.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/ourgal/himalaya-tui-bin/releases/latest",
+        "jsonpath": "$.published_at",
+        "regex": "(\\d{4}-\\d{2}-\\d{2})"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ourgal/himalaya-tui-bin/releases/latest/download/himalaya-tui-x86_64-windows.exe#/himalaya-tui.exe",
+                "hash": {
+                    "mode": "download"
+                }
+            }
+        }
+    }
+}
