@@ -1,0 +1,29 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/refs/heads/master/schema.json",
+    "version": "2026-12-08",
+    "description": "Terminal IRC client (prebuilt binaries)",
+    "homepage": "https://github.com/ourgal/senpai-bin",
+    "license": "ISC",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ourgal/senpai-bin/releases/latest/download/senpai-x86_64-windows.exe#/senpai.exe",
+            "hash": "0d0c997b8d01425b3c7b13b78b0de47b6edb48b1d63e28c57bcdd69398eacabd"
+        }
+    },
+    "bin": "senpai.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/ourgal/senpai-bin/releases/latest",
+        "jsonpath": "$.published_at",
+        "regex": "(\\d{4}-\\d{2}-\\d{2})"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ourgal/senpai-bin/releases/latest/download/senpai-x86_64-windows.exe#/senpai.exe",
+                "hash": {
+                    "mode": "download"
+                }
+            }
+        }
+    }
+}
