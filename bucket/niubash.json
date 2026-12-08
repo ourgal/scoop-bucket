@@ -9,11 +9,14 @@
             "hash": "573e6c4ed63065934408a23e2147cadf5c681ee8ba5039a90cd7659141147c6c"
         }
     },
-    "extract_dir": "niubash-v1.5.3-win-x64",
-    "bin": "niu.exe",
+    "pre_install": [
+        "$src = Get-ChildItem \"$dir\\niubash-v*-win-x64\" -Directory | Select-Object -First 1",
+        "if ($src) { Rename-Item $src.FullName 'niubash' }"
+    ],
+    "bin": "niubash/niu.exe",
     "shortcuts": [
         [
-            "niu.exe",
+            "niubash/niu.exe",
             "Niubash"
         ]
     ],
@@ -23,10 +26,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/unixwin/niubash/releases/download/v$version/niubash-win-x64.zip",
-                "hash": {
-                    "url": "$url.sha256"
-                }
+                "url": "https://github.com/unixwin/niubash/releases/download/v$version/niubash-win-x64.zip"
             }
         }
     }
