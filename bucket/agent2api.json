@@ -10,6 +10,12 @@
         }
     },
     "bin": "agent2api-server.exe",
+    "shortcuts": [
+        [
+            "agent2api-server.exe",
+            "Agent2API"
+        ]
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
