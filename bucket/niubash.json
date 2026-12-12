@@ -1,12 +1,12 @@
 {
-    "version": "1.5.6",
+    "version": "1.5.7",
     "description": "A simple and fast command-line tool for managing files and directories",
     "homepage": "https://github.com/unixwin/niubash",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/unixwin/niubash/releases/download/v1.5.6/niubash-win-x64.zip",
-            "hash": "d1e04b2c69187ad93f47c6892049999f749551fbea834a6019570b281a32e9a5"
+            "url": "https://github.com/unixwin/niubash/releases/download/v1.5.7/niubash-win-x64.zip",
+            "hash": "ca8ffd0e0cf197e3d2cbabeba506a708d0c764fff321e34044335cac9c667d4f"
         }
     },
     "pre_install": [
