@@ -1,0 +1,21 @@
+{
+    "version": "1.8.0",
+    "description": "Go CLI that writes Git commit messages and code reviews using AI, with a git prepare-commit-msg hook",
+    "homepage": "https://github.com/appleboy/CodeGPT",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-windows-amd64.exe#/codegpt.exe",
+            "hash": "3d198904a9a8ece9c8e8f581d89b159d79ffb06ab19c48c29506cda334355374"
+        }
+    },
+    "bin": "codegpt.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/appleboy/CodeGPT/releases/download/v$version/CodeGPT-$version-windows-amd64.exe#/codegpt.exe"
+            }
+        }
+    }
+}
