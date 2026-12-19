@@ -1,12 +1,12 @@
 {
-    "version": "3.1.0",
+    "version": "3.1.1",
     "description": "Profile an app, port only the hot functions to Rust with your coding agent, and prove they behave the same",
     "homepage": "https://github.com/EL4CTEO/fast-anything",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EL4CTEO/fast-anything/releases/download/v3.1.0/fast-anything-x86_64-pc-windows-msvc.zip",
-            "hash": "fdae3b3b0d1596e944381319fbf5733716be4da6673e5c9514229592d2e35488"
+            "url": "https://github.com/EL4CTEO/fast-anything/releases/download/v3.1.1/fast-anything-x86_64-pc-windows-msvc.zip",
+            "hash": "31eb96eb3836d125ffad9f68c60d19869103f86938b34d1e90d5999ac0514d23"
         }
     },
     "extract_dir": "fast-anything-x86_64-pc-windows-msvc",
