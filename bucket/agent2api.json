@@ -1,12 +1,12 @@
 {
-    "version": "3.7.4",
+    "version": "3.7.5",
     "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports.",
     "homepage": "https://github.com/aimod-cc/Agent2API",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.4/agent2api-server-windows-amd64.zip",
-            "hash": "818b06b70d84a27baf1aeaf0c45a6094ce6e01386e5a25e4a301bfbc9aa7e840"
+            "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.5/agent2api-server-windows-amd64.zip",
+            "hash": "3b0b88129fe83b4a8e6ab8f3953f4a8fef93323a95172d33145150c33ab0e31c"
         }
     },
     "bin": "agent2api-server.exe",
