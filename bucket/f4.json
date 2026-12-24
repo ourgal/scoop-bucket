@@ -1,0 +1,35 @@
+{
+    "version": "0.4.0-beta",
+    "description": "Dual-pane file manager inspired by Far Manager",
+    "homepage": "https://github.com/unxed/f4",
+    "license": "BSD-3-Clause",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/unxed/f4/releases/download/v0.4.0-beta/f4-windows-amd64.zip",
+            "hash": "18502cdb690ac5efeec1d303a1c685879be936972faf53b47ebb82152c5813b7"
+        },
+        "arm64": {
+            "url": "https://github.com/unxed/f4/releases/download/v0.4.0-beta/f4-windows-arm64.zip",
+            "hash": "3f7602b2ae9118181bc8b5a0a224cfe5ef1305d8e8faa696d3439bcc69e1816f"
+        }
+    },
+    "extract_dir": "f4",
+    "bin": [
+        "f4.exe",
+        "f4-gui.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/unxed/f4",
+        "regex": "(?:v|V)?(\\d+\\.\\d+\\.\\d+(?:-[\\w.]+)?)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/unxed/f4/releases/download/v$version/f4-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/unxed/f4/releases/download/v$version/f4-windows-arm64.zip"
+            }
+        }
+    }
+}
