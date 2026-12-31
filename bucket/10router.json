@@ -1,12 +1,12 @@
 {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "description": "本地智能 AI 路由网关与用量仪表盘",
     "homepage": "https://github.com/techysy/10router",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/techysy/10router/releases/download/v1.9.0/10Router-Win-Portable-1.9.0.exe",
-            "hash": "5ebc3942ddb93edc109fb962ef73ed650cb9869c24a1acf82e1317a570e60ea1"
+            "url": "https://github.com/techysy/10router/releases/download/v1.9.1/10Router-Win-Portable-1.9.1.exe",
+            "hash": "c10fc8905af1f1958e83ccef4cb03b49adbe8f604932780c7601a41cd06ccd41"
         }
     },
     "shortcuts": [
